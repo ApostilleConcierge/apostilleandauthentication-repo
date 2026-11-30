@@ -46,9 +46,8 @@
     header { border-bottom:1px solid var(--line); }
     header a, .button { text-decoration:none; font-weight:700; }
     nav, .actions { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
-    .header-group {display:flex;align-items:center;gap:1rem;max-width:56%}.header-group strong{font-size:1.1rem;color:var(--navy)}
-    .header-photo { width:260px;height:105px;object-fit:cover;border-radius:.6rem;display:block; }
-    .hero-photo { width:100%;height:210px;object-fit:cover;border-radius:.65rem;display:block;margin:0; }
+    .header-group {display:flex;align-items:center;gap:1rem;max-width:65%}.header-group strong{font-size:1.1rem;color:var(--navy)}
+    .header-photo { width:345px;height:138px;object-fit:cover;border-radius:.6rem;display:block; }
     .eyebrow { font-size:.9rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#876022; }
     .service-visual { width:100%;height:155px;object-fit:cover;border-radius:.55rem;margin:0 0 1rem; }
     .footer-brand {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
@@ -57,7 +56,7 @@
     .footer-links {display:flex;flex-direction:column;gap:.4rem;align-items:flex-end}
     .footer-links a {font-weight:650}
     .foot-photo {width:170px;height:85px;object-fit:cover;border-radius:.5rem}
-    .hero { display:grid; grid-template-columns:1.08fr 1fr; gap:clamp(1.5rem,5vw,5rem); align-items:start; padding-block:1.2rem 2rem; }
+    .hero { display:grid; grid-template-columns:1.08fr 1fr; gap:clamp(1.5rem,5vw,5rem); align-items:start; padding-block:1rem 2rem; }
     h1,h2,h3 { line-height:1.13; margin:0; }
     h1,h2 { font-family:Georgia,serif; }
     h1 { font-size:clamp(2.55rem,6.5vw,5.6rem); letter-spacing:-.045em; color:var(--navy); }
@@ -76,7 +75,7 @@
     summary { cursor:pointer; font-weight:700; }
     details p { max-width:70ch; margin:.65rem 0 0; }
     footer { border-top:1px solid var(--line);padding-block:2rem;column-gap:2rem;row-gap:1.1rem; }
-    @media (max-width:720px) { .hero,.steps,.service-grid { grid-template-columns:1fr; } .footer-links {align-items:flex-start} .header-group {max-width:100%}.header-group strong{font-size:.95rem}.header-photo {width:160px;height:70px}.hero-photo{height:150px} h1{font-size:clamp(2.4rem,10vw,4rem)} }
+    @media (max-width:720px) { .hero,.steps,.service-grid { grid-template-columns:1fr; } .footer-links {align-items:flex-start} .header-group {max-width:100%}.header-group strong{font-size:.95rem}.header-photo {width:210px;height:88px} h1{font-size:clamp(2.4rem,10vw,4rem)} }
   </style>
 </head>
 <body>
@@ -90,7 +89,7 @@
     </nav>
   </header>
   <main class="wrap" id="main">
-    <img class="hero-photo" src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%22420%22%20viewBox%3D%220%200%201200%20420%22%3E%0A%3Cdefs%3E%3ClinearGradient%20id%3D%22b%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23152747%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23594026%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22paper%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fffaf0%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e8dcc0%22%2F%3E%3C%2FlinearGradient%3E%3Cfilter%20id%3D%22shadow%22%3E%3CfeDropShadow%20dx%3D%223%22%20dy%3D%229%22%20stdDeviation%3D%228%22%20flood-opacity%3D%22.3%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%0A%3Crect%20width%3D%221200%22%20height%3D%22420%22%20fill%3D%22url(%23b)%22%2F%3E%0A%3Cpath%20d%3D%22M0%20350Q400%20300%20820%20345T1200%20330V420H0Z%22%20fill%3D%22%23503520%22%20opacity%3D%22.5%22%2F%3E%0A%3Cg%20transform%3D%22translate(165%2048)%20rotate(-7%20215%20150)%22%20filter%3D%22url(%23shadow)%22%3E%3Crect%20width%3D%22440%22%20height%3D%22310%22%20rx%3D%226%22%20fill%3D%22url(%23paper)%22%2F%3E%3Crect%20x%3D%2219%22%20y%3D%2220%22%20width%3D%22402%22%20height%3D%22270%22%20rx%3D%223%22%20fill%3D%22none%22%20stroke%3D%22%23bb953f%22%20stroke-width%3D%224%22%2F%3E%3Ctext%20x%3D%22220%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-size%3D%2249%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%2311244d%22%3EAPOSTILLE%3C%2Ftext%3E%3Cpath%20d%3D%22M85%20130h267m-267%2020h267m-267%2020h210%22%20stroke%3D%22%23a8a3a0%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22226%22%20r%3D%2248%22%20fill%3D%22%23d7ae4f%22%20stroke%3D%22%23ffdf77%22%20stroke-width%3D%227%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22226%22%20r%3D%2231%22%20fill%3D%22none%22%20stroke%3D%22%2377510f%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M312%20264l-12%2035%2031-16%2022%2021-7-40%22%20fill%3D%22%23071b48%22%2F%3E%3C%2Fg%3E%0A%3Cg%20transform%3D%22translate(570%2061)%20rotate(5%20230%20145)%22%20filter%3D%22url(%23shadow)%22%3E%3Crect%20width%3D%22400%22%20height%3D%22290%22%20rx%3D%226%22%20fill%3D%22url(%23paper)%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2218%22%20width%3D%22364%22%20height%3D%22254%22%20fill%3D%22none%22%20stroke%3D%22%23cbb16a%22%20stroke-width%3D%223%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%2282%22%20text-anchor%3D%22middle%22%20font-size%3D%2239%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%2311244d%22%3EFBI%20BACKGROUND%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22124%22%20text-anchor%3D%22middle%22%20font-size%3D%2239%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%2311244d%22%3ECHECK%3C%2Ftext%3E%3Cpath%20d%3D%22M90%20153h222m-222%2021h222m-222%2021h170%22%20stroke%3D%22%23b3aca2%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22228%22%20r%3D%2230%22%20fill%3D%22none%22%20stroke%3D%22%23c8b988%22%20stroke-width%3D%224%22%2F%3E%3C%2Fg%3E%0A%3Cg%20transform%3D%22translate(890%20154)%20rotate(14%2080%20100)%22%20filter%3D%22url(%23shadow)%22%3E%3Crect%20width%3D%22179%22%20height%3D%22219%22%20rx%3D%2213%22%20fill%3D%22%23101f43%22%20stroke%3D%22%23d9ac51%22%20stroke-width%3D%223%22%2F%3E%3Ctext%20x%3D%2290%22%20y%3D%2261%22%20text-anchor%3D%22middle%22%20font-size%3D%2228%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23e5bc68%22%3EPASSPORT%3C%2Ftext%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22120%22%20r%3D%2234%22%20fill%3D%22none%22%20stroke%3D%22%23e5bc68%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M75%20121h30m-15-19v40%22%20stroke%3D%22%23e5bc68%22%20stroke-width%3D%223%22%2F%3E%3C%2Fg%3E%0A%3Cg%20transform%3D%22translate(57%20226)%22%20filter%3D%22url(%23shadow)%22%3E%3Crect%20x%3D%220%22%20y%3D%22104%22%20width%3D%22127%22%20height%3D%2224%22%20rx%3D%226%22%20fill%3D%22%23be9139%22%2F%3E%3Crect%20x%3D%2231%22%20y%3D%2274%22%20width%3D%2265%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%23f0cc79%22%2F%3E%3Cpath%20d%3D%22M48%2076v-61q17-30%2031%200v61%22%20stroke%3D%22%23a16d24%22%20stroke-width%3D%2220%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%2265%22%20y%3D%22117%22%20text-anchor%3D%22middle%22%20font-size%3D%2210%22%20fill%3D%22%23241609%22%3ENOTARY%3C%2Ftext%3E%3C%2Fg%3E%0A%3Cpath%20d%3D%22M420%20381l330-20%22%20stroke%3D%22%230a1021%22%20stroke-width%3D%2214%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M740%20362l25-3%22%20stroke%3D%22%23f5c465%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%2F%3E%0A%3C%2Fsvg%3E" alt="Apostille paperwork and FBI background check documents displayed together"><section class="hero" aria-labelledby="headline">
+    <section class="hero" aria-labelledby="headline">
       <div>
         <p class="eyebrow">Federal and New York State document services</p>
         <h1 id="headline">Apostille &amp; Document <em>Authentication in NYC</em></h1>
